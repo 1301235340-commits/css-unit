@@ -1,0 +1,28 @@
+body {
+    background-color: rgb(89, 76, 101);
+}
+
+.header {
+    background-color: rgb(214, 194, 248);
+    padding: 2%;
+    font-size: 20px;
+}
+
+.header h1 {
+    color: rgb(214, 149, 248);
+    font-size: 2em;
+}
+
+.header a {
+    color: aquamarine;
+    font-size: 1em;
+}
+
+.gallery {
+    background-color: rgb(89, 76, 101);
+}
+
+.gallery img {
+    width: 17%;
+    margin: 1%;
+}
